@@ -1,0 +1,10 @@
+/* One Dark Theme */
+@define-color bg_color #282c34;
+@define-color text_color #abb2bf;
+@define-color text_inactive #5c6370;
+@define-color text_inactive_dim #3e4451;
+@define-color accent_color #61afef;
+@define-color surface_color #3e4451;
+@define-color separator_color #5c6370;
+@define-color progress_bg rgba(171, 178, 191, 0.1);
+@define-color progress_fg rgba(171, 178, 191, 0.2);

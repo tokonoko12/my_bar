@@ -1,0 +1,10 @@
+/* Tokyo Night Theme */
+@define-color bg_color #1a1b26;
+@define-color text_color #c0caf5;
+@define-color text_inactive #565f89;
+@define-color text_inactive_dim #414868;
+@define-color accent_color #7aa2f7;
+@define-color surface_color #24283b;
+@define-color separator_color #414868;
+@define-color progress_bg rgba(192, 202, 245, 0.1);
+@define-color progress_fg rgba(192, 202, 245, 0.2);

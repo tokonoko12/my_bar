@@ -1,0 +1,206 @@
+@import url("themes/github_dark.css");
+
+/* Global Reset */
+* {
+    font-family: "CaskaydiaCove Nerd Font", "Cascadia Code", Monospace;
+    font-size: 11px;
+    color: @text_color;
+    font-weight: 700;
+}
+
+window#bar {
+    background-color: @bg_color;
+    /* border-bottom: 1px solid @text_color; */
+}
+
+/* Workspaces */
+.workspace-content {
+    padding: 0px 2px;
+    border-radius: 0px;
+}
+
+.workspace-content.inactive label {
+    color: @text_inactive;
+}
+
+.workspace-content.occupied label {
+    color: @text_color;
+}
+
+.workspace-content.active label {
+    color: @bg_color;
+}
+
+.workspace-content.active {
+    background-color: @accent_color;
+}
+
+/* Windows */
+.active-window label {
+    color: @text_color;
+}
+
+.inactive-window label {
+    color: @text_inactive_dim;
+}
+
+.window-item {
+    padding-left: 2px;
+    padding-right: 4px;
+    font-weight: bolder;
+}
+
+.active-window {
+    background-color: @surface_color;
+    border-radius: 0px;
+    margin: 2px 0px;
+}
+
+.inactive-window {
+    font-weight: normal;
+}
+
+.separator {
+    color: @separator_color;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+/* Modules */
+.volume-module {
+    color: @text_color;
+    font-weight: bold;
+    padding-left: 2px;
+    padding-right: 2px;
+    margin-right: 1px;
+}
+
+.connectivity-module {
+    color: @text_color;
+    font-weight: bold;
+    padding-left: 2px;
+    padding-right: 2px;
+    margin-right: 1px;
+}
+
+.mpris-module {
+    color: @accent_color;
+    font-weight: bold;
+    background-color: @surface_color;
+    border-radius: 0px;
+    margin: 2px 2px;
+}
+
+.player-icon {
+    padding: 2px 4px;
+}
+
+.active-player image {
+    opacity: 1;
+}
+
+.active-player {
+    border-bottom: 2px solid @accent_color;
+    /* Active underline */
+    margin-bottom: 2px;
+    /* Lift slightly to compensate border? */
+}
+
+.inactive-player image {
+    opacity: 0.3;
+}
+
+.inactive-player:hover {
+    opacity: 0.8;
+}
+
+.mpris-progress {
+    border-radius: 0px;
+    background-color: transparent;
+}
+
+.mpris-progress trough {
+    background-color: @progress_bg;
+    border-radius: 0px;
+    border: none;
+    min-height: 18px;
+}
+
+.mpris-progress progress {
+    background-color: @progress_fg;
+    border-radius: 0px;
+    border: none;
+    min-height: 18px;
+}
+
+.mpris-sep {
+    color: @separator_color;
+    /* Dim separator */
+}
+
+.status-icon {
+    color: @accent_color;
+    font-weight: bold;
+    font-size: 14px;
+    /* Slightly larger icon */
+}
+
+.control-icon {
+    color: @text_color;
+    font-size: 14px;
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+.control-icon:hover {
+    color: @accent_color;
+}
+
+.visualizer-module {
+    color: @text_color;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.clock-module {
+    color: @text_color;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* Menus */
+menu {
+    border-radius: 0px;
+    background-color: @bg_color;
+    border: 1px solid @separator_color;
+    padding: 0px;
+    margin: 0px;
+}
+
+menuitem {
+    border-radius: 0px;
+    padding: 4px 8px;
+    color: @text_color;
+}
+
+menuitem:hover {
+    background-color: @surface_color;
+    color: @accent_color;
+}
+
+menuitem radio {
+    color: @accent_color;
+    min-height: 12px;
+    min-width: 12px;
+}
+
+.player-icons-container {
+    margin-right: 5px;
+}
+
+.taskbar-separator {
+    color: @text_inactive;
+    margin-left: 2px;
+    margin-right: 2px;
+    font-size: 10px;
+}

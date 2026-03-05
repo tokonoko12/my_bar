@@ -1,0 +1,188 @@
+@import url("themes/github_dark.css");
+
+/* Global Reset */
+* {
+    font-family: monospace, "Cascadia Code", "CaskaydiaCove Nerd Font";
+    font-size: 13px;
+    font-weight: 600;
+}
+
+window#bar {
+    background-color: @bg_color;
+}
+
+/* Workspaces */
+.workspace-content {
+    padding: 0px 8px;
+    background-color: @surface_color;
+}
+
+.workspace-content.inactive label {
+    color: @text_inactive;
+}
+
+.workspace-content.occupied label {
+    color: @text_color;
+}
+
+.workspace-content.occupied {
+    background-color: @separator_color;
+}
+
+.workspace-content.active label {
+    color: @surface_color;
+}
+
+.workspace-content.active {
+    background-color: @text_color;
+}
+
+.layout-indicator {
+    color: @text_inactive;
+    padding: 0px 4px;
+    font-weight: bold;
+}
+
+/* Theme Switcher */
+.theme-switcher {
+    padding: 0px 8px;
+    color: @text_inactive;
+}
+
+.theme-switcher:hover {
+    background-color: @text_color;
+    color: @surface_color;
+}
+
+/* Windows */
+.active-window label {
+    color: @base_color;
+}
+
+.inactive-window label {
+    color: @text_inactive;
+}
+
+.window-item {
+    margin-right: 6px;
+}
+
+.active-window {
+    background-color: alpha(@accent_color, 0.6);
+}
+
+.inactive-window {
+    background-color: transparent;
+}
+
+.separator {
+    color: @text_inactive;
+    margin-left: 2px;
+    margin-right: 2px;
+}
+
+/* Modules */
+/* Modules */
+.volume-module {
+    color: @text_color;
+    padding: 0px 6px;
+}
+
+.connectivity-module {
+    color: @text_color;
+    padding: 0px 6px;
+}
+
+.mpris-module {
+    color: @text_color;
+    background-color: transparent;
+    padding: 0px 6px;
+}
+
+.player-icon {
+    padding: 2px 4px;
+    margin: 2px 0px;
+    border-radius: 4px;
+}
+
+.active-player image {
+    opacity: 1;
+}
+
+.active-player {
+    background-color: @surface_color;
+}
+
+.inactive-player image {
+    opacity: 0.3;
+}
+
+.inactive-player:hover {
+    opacity: 0.8;
+}
+
+
+.mpris-sep {
+    color: @text_inactive;
+}
+
+.status-icon {
+    color: @text_inactive;
+    font-size: 14px;
+}
+
+.control-icon {
+    color: @text_inactive;
+    font-size: 14px;
+    padding: 0px 4px;
+}
+
+.control-icon:hover {
+    color: @text_color;
+}
+
+.visualizer-module {
+    color: @text_color;
+}
+
+.clock-module {
+    color: @text_color;
+    margin-right: 8px;
+}
+
+/* Menus */
+menu {
+    border-radius: 0px;
+    background-color: @surface_color;
+    border: 1px solid @separator_color;
+    padding: 0px;
+    margin: 0px;
+}
+
+menuitem {
+    border-radius: 0px;
+    padding: 4px 8px;
+    color: @text_color;
+}
+
+menuitem:hover {
+    background-color: @separator_color;
+    color: @text_color;
+}
+
+menuitem radio {
+    color: @accent_color;
+    min-height: 12px;
+    min-width: 12px;
+}
+
+.player-icons-container {
+    margin-right: 5px;
+}
+
+.taskbar-separator {
+    color: @text_inactive;
+    margin-left: 2px;
+    margin-right: 2px;
+    font-size: 10px;
+}

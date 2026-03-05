@@ -1,0 +1,10 @@
+/* Color Definitions */
+@define-color bg_color rgba(0, 0, 0, 1.0);
+@define-color text_color #ffffff;
+@define-color text_inactive #7a7979;
+@define-color text_inactive_dim #888888;
+@define-color accent_color #a6e3a1;
+@define-color surface_color #333333;
+@define-color separator_color #444444;
+@define-color progress_bg rgba(255, 255, 255, 0.1);
+@define-color progress_fg rgba(255, 255, 255, 0.2);

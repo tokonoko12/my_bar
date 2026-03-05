@@ -1,0 +1,10 @@
+/* Rose Pine Theme */
+@define-color bg_color #191724;
+@define-color text_color #e0def4;
+@define-color text_inactive #908caa;
+@define-color text_inactive_dim #6e6a86;
+@define-color accent_color #c4a7e7;
+@define-color surface_color #26233a;
+@define-color separator_color #44415a;
+@define-color progress_bg rgba(224, 222, 244, 0.1);
+@define-color progress_fg rgba(224, 222, 244, 0.2);

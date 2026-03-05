@@ -1,0 +1,64 @@
+bar:
+  left:
+    - theme_switcher
+    - workspaces
+    - separator
+    - layout_indicator
+    - separator
+
+  center:
+    - windows
+  right:
+    - separator
+    - mpris
+    - separator
+    - visualizer
+    - separator
+    - connectivity
+    - volume
+    - separator
+    - clock
+
+widgets:
+  separator:
+    text: "|"
+  spacer:
+    width: 5
+  workspaces:
+    monitors:
+      "eDP-1":
+        "0": "OTHER"
+      "HDMI-A-1":
+        "1": "1:WEB"
+        "2": "2:CODE"
+        "3": "3:TERM"
+        "4": "4:MISC"
+  
+  windows:
+    ignore_titles:
+      - "picture-in-picture"
+      
+  layout_indicator:
+    float_indicator: "float"
+    group_indicator: "group"
+    
+  mpris:
+    max_width: 10
+    scroll_separator: ""
+    default_icon: "multimedia-player"
+    
+  visualizer:
+    bars: 8
+    framerate: 20
+    
+  connectivity:
+    wifi_icon: " "
+    ethernet_icon: " "
+    disconnected_icon: " "
+    bt_icon: ""
+    
+  volume:
+    step_size: 2
+    
+  clock:
+    format: "%d/%m/%Y (%a) | %H:%M"

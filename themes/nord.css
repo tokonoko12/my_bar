@@ -1,0 +1,10 @@
+/* Nord Theme */
+@define-color bg_color #2e3440;
+@define-color text_color #d8dee9;
+@define-color text_inactive #4c566a;
+@define-color text_inactive_dim #434c5e;
+@define-color accent_color #81a1c1;
+@define-color surface_color #3b4252;
+@define-color separator_color #434c5e;
+@define-color progress_bg rgba(216, 222, 233, 0.1);
+@define-color progress_fg rgba(216, 222, 233, 0.2);

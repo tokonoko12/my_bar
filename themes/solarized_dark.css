@@ -1,0 +1,10 @@
+/* Solarized Dark Theme */
+@define-color bg_color #002b36;
+@define-color text_color #839496;
+@define-color text_inactive #586e75;
+@define-color text_inactive_dim #073642;
+@define-color accent_color #2aa198;
+@define-color surface_color #073642;
+@define-color separator_color #586e75;
+@define-color progress_bg rgba(131, 148, 150, 0.1);
+@define-color progress_fg rgba(131, 148, 150, 0.2);

@@ -1,0 +1,10 @@
+/* Catppuccin Macchiato Theme */
+@define-color bg_color #24273a;
+@define-color text_color #cad3f5;
+@define-color text_inactive #8087a2;
+@define-color text_inactive_dim #5b6078;
+@define-color accent_color #8aadf4;
+@define-color surface_color #363a4f;
+@define-color separator_color #494d64;
+@define-color progress_bg rgba(202, 211, 245, 0.1);
+@define-color progress_fg rgba(202, 211, 245, 0.2);

@@ -1,0 +1,10 @@
+/* Dracula Theme */
+@define-color bg_color #282a36;
+@define-color text_color #f8f8f2;
+@define-color text_inactive #6272a4;
+@define-color text_inactive_dim #44475a;
+@define-color accent_color #bd93f9;
+@define-color surface_color #44475a;
+@define-color separator_color #6272a4;
+@define-color progress_bg rgba(248, 248, 242, 0.1);
+@define-color progress_fg rgba(248, 248, 242, 0.2);

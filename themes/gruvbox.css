@@ -1,0 +1,10 @@
+/* Gruvbox Theme */
+@define-color bg_color #282828;
+@define-color text_color #ebdbb2;
+@define-color text_inactive #a89984;
+@define-color text_inactive_dim #928374;
+@define-color accent_color #d79921;
+@define-color surface_color #3c3836;
+@define-color separator_color #504945;
+@define-color progress_bg rgba(235, 219, 178, 0.1);
+@define-color progress_fg rgba(235, 219, 178, 0.2);
